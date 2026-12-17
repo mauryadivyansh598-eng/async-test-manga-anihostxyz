@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "mangaId": "mng_sotz1hi1vd",
+  "title": "Async Test Manga",
+  "slug": "async-test-manga",
+  "alternativeTitles": [],
+  "description": "Test desc",
+  "type": "manga",
+  "status": "ongoing",
+  "publicationYear": null,
+  "language": "en",
+  "authors": [],
+  "artists": [],
+  "categories": [
+    "Action"
+  ],
+  "tags": [],
+  "contentRating": "safe",
+  "readingDirection": "rtl",
+  "images": {
+    "cover": "https://raw.githubusercontent.com/mauryadivyansh598-eng/async-test-manga-anihostxyz/main/details/cover.png",
+    "hero": null,
+    "backdrop": null
+  },
+  "totalChapters": 0,
+  "latestChapter": null,
+  "chapters": [],
+  "repository": {
+    "owner": "mauryadivyansh598-eng",
+    "name": "async-test-manga-anihostxyz",
+    "branch": "main"
+  },
+  "createdAt": "2026-12-17T08:05:15.920Z",
+  "updatedAt": "2026-12-17T08:05:15.920Z",
+  "deletedAt": null
+}
