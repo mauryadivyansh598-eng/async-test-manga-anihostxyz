@@ -1,0 +1,19 @@
+{
+  "chapterId": "ch_cml17ma2nz",
+  "mangaId": "mng_sotz1hi1vd",
+  "number": 3,
+  "title": "Chapter 3",
+  "volume": null,
+  "language": "en",
+  "totalPages": 1,
+  "pages": [
+    {
+      "number": 1,
+      "file": "001.png",
+      "url": "https://raw.githubusercontent.com/mauryadivyansh598-eng/async-test-manga-anihostxyz/main/chapters/chapter-0003/001.png",
+      "sizeBytes": 78
+    }
+  ],
+  "publishedAt": "2026-12-17T08:12:10.769Z",
+  "updatedAt": "2026-12-17T08:12:10.769Z"
+}
