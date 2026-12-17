@@ -22,8 +22,8 @@
     "hero": null,
     "backdrop": null
   },
-  "totalChapters": 1,
-  "latestChapter": 1,
+  "totalChapters": 2,
+  "latestChapter": 2,
   "chapters": [
     {
       "chapterId": "ch_lz72xbkczu",
@@ -35,6 +35,17 @@
       "path": "chapters/chapter-0001/chapter.json",
       "publishedAt": "2026-12-17T08:06:38.455Z",
       "updatedAt": "2026-12-17T08:06:38.455Z"
+    },
+    {
+      "chapterId": "ch_ki4e8pmt7i",
+      "number": 2,
+      "title": "Chapter 2",
+      "volume": null,
+      "language": "en",
+      "totalPages": 2,
+      "path": "chapters/chapter-0002/chapter.json",
+      "publishedAt": "2026-12-17T08:09:39.636Z",
+      "updatedAt": "2026-12-17T08:09:39.636Z"
     }
   ],
   "repository": {
@@ -43,6 +54,6 @@
     "branch": "main"
   },
   "createdAt": "2026-12-17T08:05:15.920Z",
-  "updatedAt": "2026-12-17T08:09:28.046Z",
+  "updatedAt": "2026-12-17T08:09:39.636Z",
   "deletedAt": null
 }
