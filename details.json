@@ -4,7 +4,7 @@
   "title": "Async Test Manga",
   "slug": "async-test-manga",
   "alternativeTitles": [],
-  "description": "Test desc",
+  "description": "Updated desc",
   "type": "manga",
   "status": "ongoing",
   "publicationYear": null,
@@ -43,6 +43,6 @@
     "branch": "main"
   },
   "createdAt": "2026-12-17T08:05:15.920Z",
-  "updatedAt": "2026-12-17T08:06:38.455Z",
+  "updatedAt": "2026-12-17T08:09:28.046Z",
   "deletedAt": null
 }
