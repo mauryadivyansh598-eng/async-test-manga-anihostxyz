@@ -1,0 +1,25 @@
+{
+  "chapterId": "ch_lz72xbkczu",
+  "mangaId": "mng_sotz1hi1vd",
+  "number": 1,
+  "title": "Chapter 1",
+  "volume": null,
+  "language": "en",
+  "totalPages": 2,
+  "pages": [
+    {
+      "number": 1,
+      "file": "001.png",
+      "url": "https://raw.githubusercontent.com/mauryadivyansh598-eng/async-test-manga-anihostxyz/main/chapters/chapter-0001/001.png",
+      "sizeBytes": 78
+    },
+    {
+      "number": 2,
+      "file": "002.png",
+      "url": "https://raw.githubusercontent.com/mauryadivyansh598-eng/async-test-manga-anihostxyz/main/chapters/chapter-0001/002.png",
+      "sizeBytes": 77
+    }
+  ],
+  "publishedAt": "2026-12-17T08:06:38.455Z",
+  "updatedAt": "2026-12-17T08:06:38.455Z"
+}

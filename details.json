@@ -22,15 +22,27 @@
     "hero": null,
     "backdrop": null
   },
-  "totalChapters": 0,
-  "latestChapter": null,
-  "chapters": [],
+  "totalChapters": 1,
+  "latestChapter": 1,
+  "chapters": [
+    {
+      "chapterId": "ch_lz72xbkczu",
+      "number": 1,
+      "title": "Chapter 1",
+      "volume": null,
+      "language": "en",
+      "totalPages": 2,
+      "path": "chapters/chapter-0001/chapter.json",
+      "publishedAt": "2026-12-17T08:06:38.455Z",
+      "updatedAt": "2026-12-17T08:06:38.455Z"
+    }
+  ],
   "repository": {
     "owner": "mauryadivyansh598-eng",
     "name": "async-test-manga-anihostxyz",
     "branch": "main"
   },
   "createdAt": "2026-12-17T08:05:15.920Z",
-  "updatedAt": "2026-12-17T08:05:15.920Z",
+  "updatedAt": "2026-12-17T08:06:38.455Z",
   "deletedAt": null
 }
