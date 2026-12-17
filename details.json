@@ -4,7 +4,7 @@
   "title": "Async Test Manga",
   "slug": "async-test-manga",
   "alternativeTitles": [],
-  "description": "Updated again",
+  "description": "speed patched",
   "type": "manga",
   "status": "ongoing",
   "publicationYear": null,
@@ -65,6 +65,6 @@
     "branch": "main"
   },
   "createdAt": "2026-12-17T08:05:15.920Z",
-  "updatedAt": "2026-12-17T08:12:10.769Z",
+  "updatedAt": "2026-12-17T08:14:17.216Z",
   "deletedAt": null
 }
